@@ -1,0 +1,596 @@
+﻿{
+    "gym":  {
+                "name":  "IRONPEAK",
+                "tagline":  "Forge Your Legacy",
+                "description":  "The most premium fitness experience in the city. Where champions are made.",
+                "founded":  "2015",
+                "members":  "5000+",
+                "trainers":  "50+",
+                "locations":  "3",
+                "logo":  "/logo.svg",
+                "phone":  "+91 98765 43210",
+                "email":  "info@ironpeak.in",
+                "whatsapp":  "919876543210",
+                "address":  "42, Sector 18, Noida, Uttar Pradesh 201301",
+                "mapEmbed":  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.4761083656!2d77.3194!3d28.5706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a8a8a8a8a8%3A0x0!2sSector%2018%2C%20Noida!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
+                "social":  {
+                               "instagram":  "https://instagram.com/ironpeak",
+                               "facebook":  "https://facebook.com/ironpeak",
+                               "twitter":  "https://twitter.com/ironpeak",
+                               "youtube":  "https://youtube.com/ironpeak",
+                               "tiktok":  "https://tiktok.com/@ironpeak"
+                           },
+                "hours":  {
+                              "weekdays":  "5:00 AM â€“ 11:00 PM",
+                              "saturday":  "6:00 AM â€“ 10:00 PM",
+                              "sunday":  "7:00 AM â€“ 9:00 PM"
+                          }
+            },
+    "hero":  {
+                 "heading":  "FORGE YOUR",
+                 "headingAccent":  "LEGACY",
+                 "subheading":  "Transform your body. Elevate your mind. Dominate your limits.",
+                 "backgroundImage":  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920\u0026q=80",
+                 "stats":  [
+                               {
+                                   "value":  "5000",
+                                   "label":  "Active Members",
+                                   "suffix":  "+"
+                               },
+                               {
+                                   "value":  "50",
+                                   "label":  "Expert Trainers",
+                                   "suffix":  "+"
+                               },
+                               {
+                                   "value":  "100",
+                                   "label":  "Programs",
+                                   "suffix":  "+"
+                               },
+                               {
+                                   "value":  "9",
+                                   "label":  "Years of Excellence",
+                                   "suffix":  ""
+                               }
+                           ]
+             },
+    "about":  {
+                  "heading":  "ABOUT IRONPEAK",
+                  "subheading":  "More Than a Gym â€” A Lifestyle",
+                  "description":  "Founded in 2015, IRONPEAK has redefined what a premium fitness experience looks like. We combine cutting-edge equipment, world-class trainers, and an unmatched atmosphere to help you achieve results you never thought possible.",
+                  "mission":  "Our mission is to empower every individual to unlock their full physical and mental potential through elite training, expert guidance, and a community that pushes you beyond your limits.",
+                  "image":  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800\u0026q=80",
+                  "features":  [
+                                   {
+                                       "icon":  "Dumbbell",
+                                       "title":  "Premium Equipment",
+                                       "description":  "State-of-the-art machines and free weights from the world\u0027s top brands."
+                                   },
+                                   {
+                                       "icon":  "Users",
+                                       "title":  "Expert Trainers",
+                                       "description":  "Certified professionals with decades of combined experience."
+                                   },
+                                   {
+                                       "icon":  "Clock",
+                                       "title":  "24/7 Access",
+                                       "description":  "Train on your schedule with round-the-clock facility access."
+                                   },
+                                   {
+                                       "icon":  "Shield",
+                                       "title":  "Safe Environment",
+                                       "description":  "Sanitized, secure, and monitored for your peace of mind."
+                                   },
+                                   {
+                                       "icon":  "Zap",
+                                       "title":  "High Energy",
+                                       "description":  "Electrifying atmosphere that keeps you motivated every session."
+                                   },
+                                   {
+                                       "icon":  "Trophy",
+                                       "title":  "Proven Results",
+                                       "description":  "Thousands of success stories and transformations achieved."
+                                   }
+                               ]
+              },
+    "programs":  [
+                     {
+                         "id":  "weight-training",
+                         "title":  "Weight Training",
+                         "description":  "Build raw strength and sculpt your physique with our comprehensive weight training programs designed for all levels.",
+                         "image":  "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600\u0026q=80",
+                         "duration":  "60 min",
+                         "level":  "All Levels",
+                         "category":  "Strength"
+                     },
+                     {
+                         "id":  "cardio",
+                         "title":  "Cardio Blast",
+                         "description":  "Torch calories and boost your cardiovascular health with high-intensity cardio sessions that keep your heart pumping.",
+                         "image":  "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=600\u0026q=80",
+                         "duration":  "45 min",
+                         "level":  "Beginner",
+                         "category":  "Cardio"
+                     },
+                     {
+                         "id":  "crossfit",
+                         "title":  "CrossFit",
+                         "description":  "Push your limits with functional movements performed at high intensity. The ultimate test of fitness.",
+                         "image":  "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600\u0026q=80",
+                         "duration":  "60 min",
+                         "level":  "Intermediate",
+                         "category":  "CrossFit"
+                     },
+                     {
+                         "id":  "functional-training",
+                         "title":  "Functional Training",
+                         "description":  "Train movements, not muscles. Improve your everyday performance with functional fitness routines.",
+                         "image":  "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600\u0026q=80",
+                         "duration":  "50 min",
+                         "level":  "All Levels",
+                         "category":  "Functional"
+                     },
+                     {
+                         "id":  "personal-training",
+                         "title":  "Personal Training",
+                         "description":  "One-on-one sessions tailored exclusively to your goals, fitness level, and schedule.",
+                         "image":  "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600\u0026q=80",
+                         "duration":  "60 min",
+                         "level":  "Custom",
+                         "category":  "Personal"
+                     },
+                     {
+                         "id":  "yoga",
+                         "title":  "Power Yoga",
+                         "description":  "Strengthen your body and calm your mind with our dynamic yoga classes led by certified instructors.",
+                         "image":  "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600\u0026q=80",
+                         "duration":  "75 min",
+                         "level":  "All Levels",
+                         "category":  "Yoga"
+                     },
+                     {
+                         "id":  "zumba",
+                         "title":  "Zumba",
+                         "description":  "Dance your way to fitness with our high-energy Zumba classes. Fun, effective, and addictive.",
+                         "image":  "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600\u0026q=80",
+                         "duration":  "60 min",
+                         "level":  "Beginner",
+                         "category":  "Dance"
+                     }
+                 ],
+    "trainers":  [
+                     {
+                         "id":  1,
+                         "name":  "Marcus Steel",
+                         "specialty":  "Strength \u0026 Conditioning",
+                         "experience":  "12 Years",
+                         "bio":  "Former professional athlete turned elite strength coach. Marcus has trained Olympic athletes and celebrities.",
+                         "image":  "https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400\u0026q=80",
+                         "certifications":  [
+                                                "NSCA-CSCS",
+                                                "NASM-CPT"
+                                            ],
+                         "social":  {
+                                        "instagram":  "#",
+                                        "twitter":  "#",
+                                        "linkedin":  "#"
+                                    }
+                     },
+                     {
+                         "id":  2,
+                         "name":  "Sofia Reyes",
+                         "specialty":  "Yoga \u0026 Mindfulness",
+                         "experience":  "8 Years",
+                         "bio":  "Internationally certified yoga instructor with expertise in power yoga and mindfulness meditation.",
+                         "image":  "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400\u0026q=80",
+                         "certifications":  [
+                                                "RYT-500",
+                                                "ACE-CPT"
+                                            ],
+                         "social":  {
+                                        "instagram":  "#",
+                                        "twitter":  "#",
+                                        "linkedin":  "#"
+                                    }
+                     },
+                     {
+                         "id":  3,
+                         "name":  "Jake Thunder",
+                         "specialty":  "CrossFit \u0026 HIIT",
+                         "experience":  "10 Years",
+                         "bio":  "CrossFit Level 3 trainer and former competitive CrossFit athlete. Jake pushes you to your absolute limit.",
+                         "image":  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400\u0026q=80",
+                         "certifications":  [
+                                                "CF-L3",
+                                                "USAW-L1"
+                                            ],
+                         "social":  {
+                                        "instagram":  "#",
+                                        "twitter":  "#",
+                                        "linkedin":  "#"
+                                    }
+                     },
+                     {
+                         "id":  4,
+                         "name":  "Aria Chen",
+                         "specialty":  "Nutrition \u0026 Weight Loss",
+                         "experience":  "7 Years",
+                         "bio":  "Certified nutritionist and personal trainer specializing in body transformation and sustainable weight loss.",
+                         "image":  "https://images.unsplash.com/photo-1609899537878-48b5e4a5e3e4?w=400\u0026q=80",
+                         "certifications":  [
+                                                "NASM-CPT",
+                                                "ISSA-SN"
+                                            ],
+                         "social":  {
+                                        "instagram":  "#",
+                                        "twitter":  "#",
+                                        "linkedin":  "#"
+                                    }
+                     }
+                 ],
+    "pricing":  [
+                    {
+                        "id":  "basic",
+                        "name":  "Basic",
+                        "price":  1499,
+                        "period":  "month",
+                        "description":  "Perfect for beginners starting their fitness journey",
+                        "highlighted":  false,
+                        "features":  [
+                                         {
+                                             "text":  "Gym Floor Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Locker Room Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "2 Group Classes/Week",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Fitness Assessment",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Personal Training",
+                                             "included":  false
+                                         },
+                                         {
+                                             "text":  "Nutrition Consultation",
+                                             "included":  false
+                                         },
+                                         {
+                                             "text":  "24/7 Access",
+                                             "included":  false
+                                         },
+                                         {
+                                             "text":  "Guest Passes",
+                                             "included":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "premium",
+                        "name":  "Premium",
+                        "price":  2999,
+                        "period":  "month",
+                        "description":  "Our most popular plan for serious fitness enthusiasts",
+                        "highlighted":  true,
+                        "badge":  "Most Popular",
+                        "features":  [
+                                         {
+                                             "text":  "Gym Floor Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Locker Room Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Unlimited Group Classes",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Fitness Assessment",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "4 Personal Training Sessions",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Nutrition Consultation",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "24/7 Access",
+                                             "included":  false
+                                         },
+                                         {
+                                             "text":  "Guest Passes",
+                                             "included":  false
+                                         }
+                                     ]
+                    },
+                    {
+                        "id":  "elite",
+                        "name":  "Elite",
+                        "price":  5999,
+                        "period":  "month",
+                        "description":  "The ultimate all-inclusive fitness experience",
+                        "highlighted":  false,
+                        "features":  [
+                                         {
+                                             "text":  "Gym Floor Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Locker Room Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Unlimited Group Classes",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Fitness Assessment",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Unlimited Personal Training",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "Nutrition Consultation",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "24/7 Access",
+                                             "included":  true
+                                         },
+                                         {
+                                             "text":  "2 Guest Passes/Month",
+                                             "included":  true
+                                         }
+                                     ]
+                    }
+                ],
+    "transformations":  [
+                            {
+                                "id":  1,
+                                "name":  "Alex M.",
+                                "duration":  "6 Months",
+                                "weightLost":  "20 kg",
+                                "beforeImage":  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400\u0026q=80",
+                                "afterImage":  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400\u0026q=80",
+                                "quote":  "IRONPEAK completely changed my life. I never thought I could look and feel this good."
+                            },
+                            {
+                                "id":  2,
+                                "name":  "Sarah K.",
+                                "duration":  "4 Months",
+                                "weightLost":  "14 kg",
+                                "beforeImage":  "https://images.unsplash.com/photo-1609899537878-48b5e4a5e3e4?w=400\u0026q=80",
+                                "afterImage":  "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400\u0026q=80",
+                                "quote":  "The trainers here are incredible. They pushed me beyond what I thought was possible."
+                            },
+                            {
+                                "id":  3,
+                                "name":  "David R.",
+                                "duration":  "8 Months",
+                                "weightLost":  "27 kg",
+                                "beforeImage":  "https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400\u0026q=80",
+                                "afterImage":  "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=400\u0026q=80",
+                                "quote":  "Best investment I\u0027ve ever made. The results speak for themselves."
+                            }
+                        ],
+    "schedule":  {
+                     "days":  [
+                                  "Monday",
+                                  "Tuesday",
+                                  "Wednesday",
+                                  "Thursday",
+                                  "Friday",
+                                  "Saturday",
+                                  "Sunday"
+                              ],
+                     "classes":  [
+                                     {
+                                         "time":  "6:00 AM",
+                                         "monday":  "Weight Training",
+                                         "tuesday":  "Cardio Blast",
+                                         "wednesday":  "CrossFit",
+                                         "thursday":  "Weight Training",
+                                         "friday":  "Cardio Blast",
+                                         "saturday":  "CrossFit",
+                                         "sunday":  ""
+                                     },
+                                     {
+                                         "time":  "8:00 AM",
+                                         "monday":  "Power Yoga",
+                                         "tuesday":  "Zumba",
+                                         "wednesday":  "Power Yoga",
+                                         "thursday":  "Zumba",
+                                         "friday":  "Power Yoga",
+                                         "saturday":  "Weight Training",
+                                         "sunday":  "Power Yoga"
+                                     },
+                                     {
+                                         "time":  "10:00 AM",
+                                         "monday":  "CrossFit",
+                                         "tuesday":  "Functional",
+                                         "wednesday":  "Weight Training",
+                                         "thursday":  "CrossFit",
+                                         "friday":  "Functional",
+                                         "saturday":  "Zumba",
+                                         "sunday":  "Zumba"
+                                     },
+                                     {
+                                         "time":  "12:00 PM",
+                                         "monday":  "Cardio Blast",
+                                         "tuesday":  "Weight Training",
+                                         "wednesday":  "Zumba",
+                                         "thursday":  "Cardio Blast",
+                                         "friday":  "Weight Training",
+                                         "saturday":  "Power Yoga",
+                                         "sunday":  ""
+                                     },
+                                     {
+                                         "time":  "5:00 PM",
+                                         "monday":  "Functional",
+                                         "tuesday":  "CrossFit",
+                                         "wednesday":  "Cardio Blast",
+                                         "thursday":  "Functional",
+                                         "friday":  "CrossFit",
+                                         "saturday":  "",
+                                         "sunday":  ""
+                                     },
+                                     {
+                                         "time":  "7:00 PM",
+                                         "monday":  "Zumba",
+                                         "tuesday":  "Power Yoga",
+                                         "wednesday":  "Functional",
+                                         "thursday":  "Zumba",
+                                         "friday":  "Power Yoga",
+                                         "saturday":  "",
+                                         "sunday":  ""
+                                     }
+                                 ]
+                 },
+    "testimonials":  [
+                         {
+                             "id":  1,
+                             "name":  "James Wilson",
+                             "role":  "Software Engineer",
+                             "rating":  5,
+                             "text":  "IRONPEAK is hands down the best gym I\u0027ve ever been to. The equipment is top-notch, the trainers are incredibly knowledgeable, and the atmosphere is electric. I\u0027ve seen more progress in 3 months here than in 2 years at my old gym.",
+                             "image":  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200\u0026q=80",
+                             "duration":  "Member for 1 year"
+                         },
+                         {
+                             "id":  2,
+                             "name":  "Emily Rodriguez",
+                             "role":  "Marketing Director",
+                             "rating":  5,
+                             "text":  "I was intimidated at first, but the staff made me feel so welcome. The yoga classes are phenomenal and the personal training sessions have completely transformed my body. Worth every penny!",
+                             "image":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200\u0026q=80",
+                             "duration":  "Member for 8 months"
+                         },
+                         {
+                             "id":  3,
+                             "name":  "Michael Chang",
+                             "role":  "Entrepreneur",
+                             "rating":  5,
+                             "text":  "The Elite membership is absolutely worth it. Having unlimited personal training access has accelerated my results beyond belief. The facility is immaculate and the community is incredibly supportive.",
+                             "image":  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200\u0026q=80",
+                             "duration":  "Member for 2 years"
+                         },
+                         {
+                             "id":  4,
+                             "name":  "Priya Sharma",
+                             "role":  "Doctor",
+                             "rating":  5,
+                             "text":  "As a medical professional, I appreciate the scientific approach to fitness here. The trainers understand anatomy and physiology, and the programs are evidence-based. Exceptional quality.",
+                             "image":  "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200\u0026q=80",
+                             "duration":  "Member for 6 months"
+                         },
+                         {
+                             "id":  5,
+                             "name":  "Tyler Brooks",
+                             "role":  "Personal Trainer",
+                             "rating":  5,
+                             "text":  "Even as a fitness professional myself, I\u0027m blown away by the level of expertise at IRONPEAK. The CrossFit program is world-class and the community keeps me coming back every single day.",
+                             "image":  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200\u0026q=80",
+                             "duration":  "Member for 3 years"
+                         }
+                     ],
+    "gallery":  [
+                    {
+                        "id":  1,
+                        "image":  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600\u0026q=80",
+                        "category":  "Gym Floor",
+                        "span":  "large"
+                    },
+                    {
+                        "id":  2,
+                        "image":  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600\u0026q=80",
+                        "category":  "Training",
+                        "span":  "small"
+                    },
+                    {
+                        "id":  3,
+                        "image":  "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600\u0026q=80",
+                        "category":  "Weights",
+                        "span":  "small"
+                    },
+                    {
+                        "id":  4,
+                        "image":  "https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600\u0026q=80",
+                        "category":  "CrossFit",
+                        "span":  "medium"
+                    },
+                    {
+                        "id":  5,
+                        "image":  "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600\u0026q=80",
+                        "category":  "Yoga",
+                        "span":  "medium"
+                    },
+                    {
+                        "id":  6,
+                        "image":  "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600\u0026q=80",
+                        "category":  "Functional",
+                        "span":  "small"
+                    },
+                    {
+                        "id":  7,
+                        "image":  "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600\u0026q=80",
+                        "category":  "Zumba",
+                        "span":  "small"
+                    },
+                    {
+                        "id":  8,
+                        "image":  "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=600\u0026q=80",
+                        "category":  "Cardio",
+                        "span":  "large"
+                    }
+                ],
+    "faqs":  [
+                 {
+                     "question":  "What are your operating hours?",
+                     "answer":  "We\u0027re open Mondayâ€“Friday 5:00 AM â€“ 11:00 PM, Saturday 6:00 AM â€“ 10:00 PM, and Sunday 7:00 AM â€“ 9:00 PM. Elite members enjoy 24/7 access."
+                 },
+                 {
+                     "question":  "Do you offer a free trial?",
+                     "answer":  "Yes! We offer a complimentary 3-day trial pass for new members. Visit us or sign up online to claim your free trial and experience IRONPEAK firsthand."
+                 },
+                 {
+                     "question":  "Can I freeze my membership?",
+                     "answer":  "Absolutely. Members can freeze their membership for up to 3 months per year for medical reasons or extended travel. Contact our front desk to arrange this."
+                 },
+                 {
+                     "question":  "What equipment do you have?",
+                     "answer":  "We feature over 200 pieces of premium equipment including free weights up to 150 lbs, cable machines, cardio equipment, functional training rigs, and dedicated CrossFit areas."
+                 },
+                 {
+                     "question":  "Are personal training sessions included?",
+                     "answer":  "Personal training sessions are included in Premium (4/month) and Elite (unlimited) plans. Basic members can purchase sessions separately at ₹599/session."
+                 },
+                 {
+                     "question":  "Do you have parking?",
+                     "answer":  "Yes, we have a dedicated parking lot with 100+ spaces available free of charge for all members during their workout sessions."
+                 },
+                 {
+                     "question":  "What is your cancellation policy?",
+                     "answer":  "You can cancel your membership with 30 days written notice. There are no long-term contracts â€” all plans are month-to-month."
+                 }
+             ],
+    "seo":  {
+                "title":  "IRONPEAK Gym | Premium Fitness Center | Forge Your Legacy",
+                "description":  "IRONPEAK is Noida\u0027s most premium fitness center. World-class equipment, expert trainers, and transformative programs. Join 5000+ members today.",
+                "keywords":  "premium gym, fitness center, personal training, CrossFit, yoga, weight training, Noida gym, Delhi NCR gym",
+                "ogImage":  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200\u0026q=80",
+                "siteUrl":  "https://ironpeak.in"
+            }
+}
