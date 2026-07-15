@@ -1,7 +1,7 @@
 ﻿"use client";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Dumbbell } from "lucide-react";
+import Image from "next/image";
 
 export function LoadingScreen() {
   const [loading, setLoading] = useState(true);
@@ -59,15 +59,15 @@ export function LoadingScreen() {
               <motion.div
                 animate={{ rotate: 360 }}
                 transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-                className="w-20 h-20 rounded-full border-2 border-dashed border-[#F5A623]/30"
+                className="w-24 h-24 rounded-full border-2 border-dashed border-[#F5A623]/30"
               />
               <div className="absolute inset-0 flex items-center justify-center">
                 <motion.div
-                  animate={{ scale: [1, 1.15, 1] }}
+                  animate={{ scale: [1, 1.08, 1] }}
                   transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-                  className="w-14 h-14 bg-[#F5A623] rounded-xl flex items-center justify-center shadow-2xl shadow-[#F5A623]/50"
+                  className="w-16 h-16 rounded-full overflow-hidden shadow-2xl shadow-[#F5A623]/40"
                 >
-                  <Dumbbell className="w-8 h-8 text-white" />
+                  <Image src="/logo.png" alt="Muscle House Fitness Club" width={64} height={64} className="w-full h-full object-cover" />
                 </motion.div>
               </div>
             </div>

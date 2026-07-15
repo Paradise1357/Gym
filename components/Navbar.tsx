@@ -1,7 +1,8 @@
 ﻿"use client";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from "framer-motion";
-import { Menu, X, Dumbbell, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 import gymData from "@/data/gym.json";
 
@@ -81,12 +82,8 @@ export function Navbar() {
               className="flex items-center gap-2.5 group"
               whileHover={{ scale: 1.02 }}
             >
-              <motion.div
-                whileHover={{ rotate: 180, backgroundColor: "#f0a020" }}
-                transition={{ duration: 0.4 }}
-                className="w-8 h-8 bg-[#F5A623] rounded-sm flex items-center justify-center shadow-lg shadow-[#F5A623]/30"
-              >
-                <Dumbbell className="w-4 h-4 text-white" />
+              <motion.div whileHover={{ scale: 1.1 }} transition={{ duration: 0.3 }}>
+                <Image src="/logo.png" alt="Muscle House Fitness Club" width={40} height={40} className="rounded-full" />
               </motion.div>
               <span
                 className="text-[1.6rem] font-bold tracking-[0.15em] text-white"
@@ -193,9 +190,7 @@ export function Navbar() {
 
             <div className="flex flex-col items-center justify-center h-full gap-2 relative z-10">
               <div className="mb-8 flex items-center gap-2.5">
-                <div className="w-8 h-8 bg-[#F5A623] rounded-sm flex items-center justify-center">
-                  <Dumbbell className="w-4 h-4 text-white" />
-                </div>
+                <Image src="/logo.png" alt="Muscle House Fitness Club" width={44} height={44} className="rounded-full" />
                 <span className="text-2xl font-bold tracking-[0.15em] text-white" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
                   {gym.name}
                 </span>

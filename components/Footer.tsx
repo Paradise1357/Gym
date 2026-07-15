@@ -1,7 +1,7 @@
 ﻿"use client";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import {
-  Dumbbell,
   Phone,
   Mail,
   MapPin,
@@ -71,9 +71,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-5">
-              <div className="w-8 h-8 bg-[#F5A623] rounded-sm flex items-center justify-center">
-                <Dumbbell className="w-5 h-5 text-white" />
-              </div>
+              <Image src="/logo.png" alt="Muscle House Fitness Club" width={44} height={44} className="rounded-full" />
               <span
                 className="text-2xl font-bold tracking-widest text-white"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
