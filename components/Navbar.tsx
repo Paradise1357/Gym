@@ -1,7 +1,7 @@
-"use client";
+﻿"use client";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence, useScroll, useMotionValueEvent } from "framer-motion";
-import { Menu, X, Zap, ArrowRight } from "lucide-react";
+import { Menu, X, Dumbbell, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import gymData from "@/data/gym.json";
 
@@ -69,7 +69,7 @@ export function Navbar() {
       >
         {/* Top accent line */}
         {scrolled && (
-          <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#E50914]/40 to-transparent" />
+          <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#F5A623]/40 to-transparent" />
         )}
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -82,11 +82,11 @@ export function Navbar() {
               whileHover={{ scale: 1.02 }}
             >
               <motion.div
-                whileHover={{ rotate: 180, backgroundColor: "#ff1a1a" }}
+                whileHover={{ rotate: 180, backgroundColor: "#f0a020" }}
                 transition={{ duration: 0.4 }}
-                className="w-8 h-8 bg-[#E50914] rounded-sm flex items-center justify-center shadow-lg shadow-[#E50914]/30"
+                className="w-8 h-8 bg-[#F5A623] rounded-sm flex items-center justify-center shadow-lg shadow-[#F5A623]/30"
               >
-                <Zap className="w-4.5 h-4.5 text-white fill-white" />
+                <Dumbbell className="w-4 h-4 text-white" />
               </motion.div>
               <span
                 className="text-[1.6rem] font-bold tracking-[0.15em] text-white"
@@ -114,10 +114,10 @@ export function Navbar() {
                     {isActive && (
                       <motion.span
                         layoutId="nav-indicator"
-                        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1 h-1 bg-[#E50914] rounded-full"
+                        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1 h-1 bg-[#F5A623] rounded-full"
                       />
                     )}
-                    <span className="absolute bottom-0 left-0 w-0 h-px bg-[#E50914]/60 transition-all duration-300 group-hover:w-full" />
+                    <span className="absolute bottom-0 left-0 w-0 h-px bg-[#F5A623]/60 transition-all duration-300 group-hover:w-full" />
                   </a>
                 );
               })}
@@ -130,7 +130,7 @@ export function Navbar() {
                 onClick={(e) => { e.preventDefault(); handleNavClick("#pricing"); }}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="hidden sm:inline-flex items-center gap-2 bg-[#E50914] text-white px-5 py-2.5 text-[13px] font-bold tracking-wider rounded-sm hover:bg-[#ff1a1a] transition-colors shadow-lg shadow-[#E50914]/20 group"
+                className="hidden sm:inline-flex items-center gap-2 bg-[#F5A623] text-white px-5 py-2.5 text-[13px] font-bold tracking-wider rounded-sm hover:bg-[#f0a020] transition-colors shadow-lg shadow-[#F5A623]/20 group"
               >
                 Join Now
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
@@ -138,7 +138,7 @@ export function Navbar() {
 
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-white hover:border-[#E50914]/40 hover:text-[#E50914] transition-all"
+                className="lg:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center text-white hover:border-[#F5A623]/40 hover:text-[#F5A623] transition-all"
                 aria-label="Toggle menu"
               >
                 <AnimatePresence mode="wait" initial={false}>
@@ -184,17 +184,17 @@ export function Navbar() {
             <div
               className="absolute inset-0 opacity-[0.04]"
               style={{
-                backgroundImage: `linear-gradient(rgba(229,9,20,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(229,9,20,0.5) 1px, transparent 1px)`,
+                backgroundImage: `linear-gradient(rgba(245,166,35,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(245,166,35,0.5) 1px, transparent 1px)`,
                 backgroundSize: "60px 60px",
               }}
             />
             {/* Red glow */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-[#E50914]/10 rounded-full blur-[100px]" />
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-[#F5A623]/10 rounded-full blur-[100px]" />
 
             <div className="flex flex-col items-center justify-center h-full gap-2 relative z-10">
               <div className="mb-8 flex items-center gap-2.5">
-                <div className="w-8 h-8 bg-[#E50914] rounded-sm flex items-center justify-center">
-                  <Zap className="w-4 h-4 text-white fill-white" />
+                <div className="w-8 h-8 bg-[#F5A623] rounded-sm flex items-center justify-center">
+                  <Dumbbell className="w-4 h-4 text-white" />
                 </div>
                 <span className="text-2xl font-bold tracking-[0.15em] text-white" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
                   {gym.name}
@@ -212,7 +212,7 @@ export function Navbar() {
                   className={cn(
                     "text-4xl font-bold transition-colors py-2 px-6 rounded-lg",
                     activeSection === link.href.slice(1)
-                      ? "text-[#E50914]"
+                      ? "text-[#F5A623]"
                       : "text-gray-400 hover:text-white"
                   )}
                   style={{ fontFamily: "'Bebas Neue', sans-serif" }}
@@ -227,7 +227,7 @@ export function Navbar() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: navLinks.length * 0.06 + 0.2 }}
-                className="mt-6 bg-[#E50914] text-white px-10 py-4 text-lg font-bold tracking-wider rounded-sm shadow-xl shadow-[#E50914]/30"
+                className="mt-6 bg-[#F5A623] text-white px-10 py-4 text-lg font-bold tracking-wider rounded-sm shadow-xl shadow-[#F5A623]/30"
               >
                 JOIN NOW
               </motion.a>

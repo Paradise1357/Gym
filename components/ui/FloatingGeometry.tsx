@@ -42,19 +42,19 @@ function Shape({ shape }: { shape: Shape }) {
     >
       {shape.type === "circle" && (
         <div
-          className="rounded-full bg-[#E50914]"
+          className="rounded-full bg-[#F5A623]"
           style={{ width: px, height: px, transform: `rotate(${shape.rotate}deg)` }}
         />
       )}
       {shape.type === "square" && (
         <div
-          className="bg-[#E50914]/60"
+          className="bg-[#F5A623]/60"
           style={{ width: px, height: px, transform: `rotate(${shape.rotate}deg)` }}
         />
       )}
       {shape.type === "ring" && (
         <div
-          className="rounded-full border border-[#E50914]/40"
+          className="rounded-full border border-[#F5A623]/40"
           style={{ width: px * 2.5, height: px * 2.5, transform: `rotate(${shape.rotate}deg)` }}
         />
       )}
@@ -65,7 +65,7 @@ function Shape({ shape }: { shape: Shape }) {
             height: 0,
             borderLeft: `${px / 2}px solid transparent`,
             borderRight: `${px / 2}px solid transparent`,
-            borderBottom: `${px}px solid rgba(229,9,20,0.4)`,
+            borderBottom: `${px}px solid rgba(245,166,35,0.4)`,
             transform: `rotate(${shape.rotate}deg)`,
           }}
         />

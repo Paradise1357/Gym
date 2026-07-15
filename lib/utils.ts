@@ -1,4 +1,4 @@
-import { type ClassValue, clsx } from "clsx";
+﻿import { type ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
 
 export function cn(...inputs: ClassValue[]) {
@@ -39,7 +39,7 @@ export function getBMICategory(bmi: number): {
     };
   return {
     category: "Obese",
-    color: "#E50914",
+    color: "#F5A623",
     description: "Let us create a personalized program for you.",
   };
 }

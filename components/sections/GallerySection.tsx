@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
@@ -35,7 +35,7 @@ export function GallerySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Gallery"
-          title="THE IRONPEAK"
+          title="THE MUSCLE HOUSE"
           titleAccent="EXPERIENCE"
           subtitle="A glimpse into the world-class environment where champions are forged"
         />
@@ -64,7 +64,7 @@ export function GallerySection() {
                 {/* Overlay */}
                 <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                   <div className="flex flex-col items-center gap-2">
-                    <div className="w-10 h-10 rounded-full bg-[#E50914]/90 flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-full bg-[#F5A623]/90 flex items-center justify-center">
                       <ZoomIn className="w-5 h-5 text-white" />
                     </div>
                     <span className="text-white text-xs font-semibold tracking-widest uppercase bg-black/50 px-3 py-1 rounded-full">
@@ -74,7 +74,7 @@ export function GallerySection() {
                 </div>
                 {/* Category tag */}
                 <div className="absolute bottom-2 left-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                  <span className="text-xs font-bold text-white bg-[#E50914] px-2 py-0.5 rounded">
+                  <span className="text-xs font-bold text-white bg-[#F5A623] px-2 py-0.5 rounded">
                     {item.category}
                   </span>
                 </div>
@@ -97,7 +97,7 @@ export function GallerySection() {
             {/* Close */}
             <button
               onClick={closeLightbox}
-              className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#E50914] transition-colors z-10"
+              className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#F5A623] transition-colors z-10"
               aria-label="Close lightbox"
             >
               <X className="w-5 h-5" />
@@ -106,7 +106,7 @@ export function GallerySection() {
             {/* Prev */}
             <button
               onClick={(e) => { e.stopPropagation(); navigateLightbox(-1); }}
-              className="absolute left-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#E50914] transition-colors z-10"
+              className="absolute left-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#F5A623] transition-colors z-10"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -130,7 +130,7 @@ export function GallerySection() {
                 sizes="100vw"
               />
               <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-center">
-                <span className="text-xs font-bold text-white bg-[#E50914] px-3 py-1.5 rounded-full">
+                <span className="text-xs font-bold text-white bg-[#F5A623] px-3 py-1.5 rounded-full">
                   {activeItem.category}
                 </span>
               </div>
@@ -139,7 +139,7 @@ export function GallerySection() {
             {/* Next */}
             <button
               onClick={(e) => { e.stopPropagation(); navigateLightbox(1); }}
-              className="absolute right-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#E50914] transition-colors z-10"
+              className="absolute right-4 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#F5A623] transition-colors z-10"
               aria-label="Next image"
             >
               <ChevronRight className="w-5 h-5" />
@@ -152,7 +152,7 @@ export function GallerySection() {
                   key={item.id}
                   onClick={(e) => { e.stopPropagation(); setLightbox(item.id); }}
                   className={`w-2 h-2 rounded-full transition-all ${
-                    item.id === lightbox ? "bg-[#E50914] w-4" : "bg-white/30"
+                    item.id === lightbox ? "bg-[#F5A623] w-4" : "bg-white/30"
                   }`}
                 />
               ))}

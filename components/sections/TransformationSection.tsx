@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Quote } from "lucide-react";
@@ -15,7 +15,7 @@ export function TransformationSection() {
       className="section-padding bg-[#0d0d0d] relative overflow-hidden"
     >
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#E50914]/5 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#F5A623]/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -56,14 +56,14 @@ export function TransformationSection() {
                       sizes="(max-width: 768px) 50vw, 20vw"
                     />
                     <div className="absolute inset-0 bg-black/20" />
-                    <span className="absolute bottom-2 right-2 text-xs font-bold tracking-widest text-white uppercase bg-[#E50914]/80 px-2 py-0.5 rounded">
+                    <span className="absolute bottom-2 right-2 text-xs font-bold tracking-widest text-white uppercase bg-[#F5A623]/80 px-2 py-0.5 rounded">
                       After
                     </span>
                   </div>
                   {/* Divider */}
                   <div className="absolute left-1/2 top-0 bottom-0 w-px bg-white/30 -translate-x-1/2" />
-                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-white rounded-full border-2 border-[#E50914] z-10 flex items-center justify-center">
-                    <div className="w-2 h-2 bg-[#E50914] rounded-full" />
+                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 bg-white rounded-full border-2 border-[#F5A623] z-10 flex items-center justify-center">
+                    <div className="w-2 h-2 bg-[#F5A623] rounded-full" />
                   </div>
                 </div>
 
@@ -76,12 +76,12 @@ export function TransformationSection() {
                         <span className="text-xs text-gray-500 bg-white/5 px-2 py-0.5 rounded">
                           {item.duration}
                         </span>
-                        <span className="text-xs font-semibold text-[#E50914]">
+                        <span className="text-xs font-semibold text-[#F5A623]">
                           -{item.weightLost}
                         </span>
                       </div>
                     </div>
-                    <Quote className="w-8 h-8 text-[#E50914]/30" />
+                    <Quote className="w-8 h-8 text-[#F5A623]/30" />
                   </div>
                   <p className="text-gray-400 text-sm leading-relaxed italic line-clamp-3">
                     &ldquo;{item.quote}&rdquo;
@@ -111,7 +111,7 @@ export function TransformationSection() {
             }}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="inline-flex items-center gap-2 bg-[#E50914] text-white px-8 py-4 font-semibold tracking-wide rounded-sm hover:bg-[#ff1a1a] transition-colors shadow-xl shadow-[#E50914]/30 text-sm"
+            className="inline-flex items-center gap-2 bg-[#F5A623] text-white px-8 py-4 font-semibold tracking-wide rounded-sm hover:bg-[#f0a020] transition-colors shadow-xl shadow-[#F5A623]/30 text-sm"
           >
             Start Your Transformation
           </motion.a>

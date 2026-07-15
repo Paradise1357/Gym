@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
@@ -48,14 +48,14 @@ export function TestimonialsSection() {
   return (
     <section id="testimonials" className="section-padding bg-[#0a0a0a] relative overflow-hidden">
       {/* Background elements */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#E50914]/4 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#F5A623]/4 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="Testimonials"
           title="WHAT OUR"
           titleAccent="MEMBERS SAY"
-          subtitle="Real stories from real people who transformed their lives at IRONPEAK"
+          subtitle="Real stories from real people who transformed their lives at MUSCLE HOUSE"
         />
 
         <div className="mt-14 max-w-4xl mx-auto">
@@ -63,10 +63,10 @@ export function TestimonialsSection() {
           <MotionWrapper>
             <div className="relative glass rounded-[2rem] p-8 md:p-12 border border-white/10 overflow-hidden min-h-[320px]">
               {/* Red accent top */}
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#E50914] to-transparent" />
+              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#F5A623] to-transparent" />
 
               {/* Quote icon */}
-              <Quote className="absolute top-8 right-8 w-16 h-16 text-[#E50914]/10" />
+              <Quote className="absolute top-8 right-8 w-16 h-16 text-[#F5A623]/10" />
 
               <AnimatePresence mode="wait" custom={direction}>
                 <motion.div
@@ -83,7 +83,7 @@ export function TestimonialsSection() {
                     {Array.from({ length: active.rating }).map((_, i) => (
                       <Star
                         key={i}
-                        className="w-5 h-5 text-[#E50914] fill-[#E50914]"
+                        className="w-5 h-5 text-[#F5A623] fill-[#F5A623]"
                       />
                     ))}
                   </div>
@@ -95,7 +95,7 @@ export function TestimonialsSection() {
 
                   {/* Author */}
                   <div className="flex items-center gap-4">
-                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#E50914]/40 flex-shrink-0">
+                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#F5A623]/40 flex-shrink-0">
                       <Image
                         src={active.image}
                         alt={active.name}
@@ -107,7 +107,7 @@ export function TestimonialsSection() {
                     <div>
                       <div className="font-bold text-white">{active.name}</div>
                       <div className="text-sm text-gray-400">{active.role}</div>
-                      <div className="text-xs text-[#E50914] mt-0.5">{active.duration}</div>
+                      <div className="text-xs text-[#F5A623] mt-0.5">{active.duration}</div>
                     </div>
                   </div>
                 </motion.div>
@@ -128,7 +128,7 @@ export function TestimonialsSection() {
                   }}
                   className={`transition-all duration-300 rounded-full ${
                     i === current
-                      ? "w-8 h-2 bg-[#E50914]"
+                      ? "w-8 h-2 bg-[#F5A623]"
                       : "w-2 h-2 bg-white/20 hover:bg-white/40"
                   }`}
                   aria-label={`Go to testimonial ${i + 1}`}
@@ -142,7 +142,7 @@ export function TestimonialsSection() {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => navigate(-1)}
-                className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:border-[#E50914] hover:text-[#E50914] transition-colors"
+                className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:border-[#F5A623] hover:text-[#F5A623] transition-colors"
                 aria-label="Previous"
               >
                 <ChevronLeft className="w-5 h-5" />
@@ -151,7 +151,7 @@ export function TestimonialsSection() {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => navigate(1)}
-                className="w-10 h-10 rounded-full bg-[#E50914] flex items-center justify-center text-white hover:bg-[#ff1a1a] transition-colors"
+                className="w-10 h-10 rounded-full bg-[#F5A623] flex items-center justify-center text-white hover:bg-[#f0a020] transition-colors"
                 aria-label="Next"
               >
                 <ChevronRight className="w-5 h-5" />
@@ -172,7 +172,7 @@ export function TestimonialsSection() {
                 whileTap={{ scale: 0.95 }}
                 className={`relative w-12 h-12 rounded-full overflow-hidden border-2 transition-all duration-300 flex-shrink-0 ${
                   i === current
-                    ? "border-[#E50914] opacity-100 scale-110"
+                    ? "border-[#F5A623] opacity-100 scale-110"
                     : "border-transparent opacity-40 hover:opacity-70"
                 }`}
               >

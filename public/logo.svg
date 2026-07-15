@@ -1,5 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" fill="none">
-  <rect x="0" y="8" width="24" height="24" rx="4" fill="#E50914"/>
-  <path d="M7 20H17M12 14V26" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="30" y="29" font-family="'Bebas Neue', sans-serif" font-size="24" fill="white" letter-spacing="3">IRONPEAK</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Outer black ring -->
+  <circle cx="100" cy="100" r="98" fill="#111" stroke="#000" stroke-width="2"/>
+  <!-- White inner circle -->
+  <circle cx="100" cy="100" r="82" fill="#fff"/>
+  <!-- Inner dashed ring -->
+  <circle cx="100" cy="100" r="75" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4,3"/>
+  
+  <!-- Gold shield/bodybuilder -->
+  <polygon points="100,38 130,55 130,90 100,115 70,90 70,55" fill="#F5A623" opacity="0.9"/>
+  <!-- Bodybuilder silhouette -->
+  <ellipse cx="100" cy="60" rx="10" ry="10" fill="#1a1a2e"/>
+  <path d="M80,72 Q100,65 120,72 L125,100 Q110,92 100,95 Q90,92 75,100 Z" fill="#1a1a2e"/>
+  <path d="M78,74 L68,88 L78,90 L82,78 Z" fill="#1a1a2e"/>
+  <path d="M122,74 L132,88 L122,90 L118,78 Z" fill="#1a1a2e"/>
+  <path d="M90,95 L86,118 L94,118 L100,108 L106,118 L114,118 L110,95 Z" fill="#1a1a2e"/>
+  <!-- Gold lightning bolts -->
+  <polygon points="85,78 80,90 86,88 82,100 90,86 84,88" fill="#F5A623"/>
+  <polygon points="115,78 120,90 114,88 118,100 110,86 116,88" fill="#F5A623"/>
+
+  <!-- Top text arc: MUSCLE HOUSE -->
+  <path id="topArc" d="M 18,100 A 82,82 0 0,1 182,100" fill="none"/>
+  <text font-family="Arial Black, sans-serif" font-weight="900" font-size="15" fill="#111" letter-spacing="2">
+    <textPath href="#topArc" startOffset="8%">MUSCLE HOUSE</textPath>
+  </text>
+
+  <!-- Bottom text arc: FITNESS CLUB -->
+  <path id="bottomArc" d="M 18,100 A 82,82 0 0,0 182,100" fill="none"/>
+  <text font-family="Arial Black, sans-serif" font-weight="900" font-size="15" fill="#111" letter-spacing="2">
+    <textPath href="#bottomArc" startOffset="12%">FITNESS CLUB</textPath>
+  </text>
+
+  <!-- Dots separators -->
+  <circle cx="24" cy="100" r="2.5" fill="#c0392b"/>
+  <circle cx="176" cy="100" r="2.5" fill="#c0392b"/>
 </svg>

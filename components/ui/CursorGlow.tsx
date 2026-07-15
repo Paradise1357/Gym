@@ -65,7 +65,7 @@ export function CursorGlow() {
           animate={{
             width: isHovering ? 70 : 40,
             height: isHovering ? 70 : 40,
-            backgroundColor: isHovering ? "rgba(255,255,255,0.15)" : "rgba(229,9,20,0.18)",
+            backgroundColor: isHovering ? "rgba(255,255,255,0.15)" : "rgba(245,166,35,0.18)",
           }}
           transition={{ duration: 0.25, ease: "easeOut" }}
           className="rounded-full blur-[10px]"
@@ -74,7 +74,7 @@ export function CursorGlow() {
           animate={{
             width: isHovering ? 12 : 6,
             height: isHovering ? 12 : 6,
-            backgroundColor: isHovering ? "#fff" : "#E50914",
+            backgroundColor: isHovering ? "#fff" : "#F5A623",
           }}
           transition={{ duration: 0.2, ease: "easeOut" }}
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full"

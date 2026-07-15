@@ -1,24 +1,24 @@
 ﻿{
     "gym":  {
-                "name":  "IRONPEAK",
-                "tagline":  "Forge Your Legacy",
-                "description":  "The most premium fitness experience in the city. Where champions are made.",
+                "name":  "MUSCLE HOUSE FITNESS CLUB",
+                "tagline":  "Build Your Legacy",
+                "description":  "The most premium fitness experience in Pune. Where champions are built.",
                 "founded":  "2015",
                 "members":  "5000+",
                 "trainers":  "50+",
                 "locations":  "3",
                 "logo":  "/logo.svg",
-                "phone":  "+91 98765 43210",
-                "email":  "info@ironpeak.in",
-                "whatsapp":  "919876543210",
-                "address":  "42, Sector 18, Noida, Uttar Pradesh 201301",
-                "mapEmbed":  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.4761083656!2d77.3194!3d28.5706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a8a8a8a8a8%3A0x0!2sSector%2018%2C%20Noida!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
+                "phone":  "+91 87964 77257",
+                "email":  "info@musclehouse.in",
+                "whatsapp":  "918796477257",
+                "address":  "Muscle House Fitness Club, Pune, Maharashtra",
+                "mapEmbed":  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.0!2d73.82779775582209!3d18.446606329247306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDI2JzQ3LjgiTiA3M8KwNDknNDAuMSJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin",
                 "social":  {
-                               "instagram":  "https://instagram.com/ironpeak",
-                               "facebook":  "https://facebook.com/ironpeak",
-                               "twitter":  "https://twitter.com/ironpeak",
-                               "youtube":  "https://youtube.com/ironpeak",
-                               "tiktok":  "https://tiktok.com/@ironpeak"
+                               "instagram":  "https://instagram.com/MUSCLE HOUSE",
+                               "facebook":  "https://facebook.com/MUSCLE HOUSE",
+                               "twitter":  "https://twitter.com/MUSCLE HOUSE",
+                               "youtube":  "https://youtube.com/MUSCLE HOUSE",
+                               "tiktok":  "https://tiktok.com/@MUSCLE HOUSE"
                            },
                 "hours":  {
                               "weekdays":  "5:00 AM â€“ 11:00 PM",
@@ -55,9 +55,9 @@
                            ]
              },
     "about":  {
-                  "heading":  "ABOUT IRONPEAK",
+                  "heading":  "ABOUT MUSCLE HOUSE",
                   "subheading":  "More Than a Gym â€” A Lifestyle",
-                  "description":  "Founded in 2015, IRONPEAK has redefined what a premium fitness experience looks like. We combine cutting-edge equipment, world-class trainers, and an unmatched atmosphere to help you achieve results you never thought possible.",
+                  "description":  "Founded in 2015, MUSCLE HOUSE has redefined what a premium fitness experience looks like. We combine cutting-edge equipment, world-class trainers, and an unmatched atmosphere to help you achieve results you never thought possible.",
                   "mission":  "Our mission is to empower every individual to unlock their full physical and mental potential through elite training, expert guidance, and a community that pushes you beyond your limits.",
                   "image":  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800\u0026q=80",
                   "features":  [
@@ -365,7 +365,7 @@
                                 "weightLost":  "20 kg",
                                 "beforeImage":  "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400\u0026q=80",
                                 "afterImage":  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400\u0026q=80",
-                                "quote":  "IRONPEAK completely changed my life. I never thought I could look and feel this good."
+                                "quote":  "MUSCLE HOUSE completely changed my life. I never thought I could look and feel this good."
                             },
                             {
                                 "id":  2,
@@ -465,7 +465,7 @@
                              "name":  "James Wilson",
                              "role":  "Software Engineer",
                              "rating":  5,
-                             "text":  "IRONPEAK is hands down the best gym I\u0027ve ever been to. The equipment is top-notch, the trainers are incredibly knowledgeable, and the atmosphere is electric. I\u0027ve seen more progress in 3 months here than in 2 years at my old gym.",
+                             "text":  "MUSCLE HOUSE is hands down the best gym I\u0027ve ever been to. The equipment is top-notch, the trainers are incredibly knowledgeable, and the atmosphere is electric. I\u0027ve seen more progress in 3 months here than in 2 years at my old gym.",
                              "image":  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200\u0026q=80",
                              "duration":  "Member for 1 year"
                          },
@@ -501,7 +501,7 @@
                              "name":  "Tyler Brooks",
                              "role":  "Personal Trainer",
                              "rating":  5,
-                             "text":  "Even as a fitness professional myself, I\u0027m blown away by the level of expertise at IRONPEAK. The CrossFit program is world-class and the community keeps me coming back every single day.",
+                             "text":  "Even as a fitness professional myself, I\u0027m blown away by the level of expertise at MUSCLE HOUSE. The CrossFit program is world-class and the community keeps me coming back every single day.",
                              "image":  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200\u0026q=80",
                              "duration":  "Member for 3 years"
                          }
@@ -563,7 +563,7 @@
                  },
                  {
                      "question":  "Do you offer a free trial?",
-                     "answer":  "Yes! We offer a complimentary 3-day trial pass for new members. Visit us or sign up online to claim your free trial and experience IRONPEAK firsthand."
+                     "answer":  "Yes! We offer a complimentary 3-day trial pass for new members. Visit us or sign up online to claim your free trial and experience MUSCLE HOUSE firsthand."
                  },
                  {
                      "question":  "Can I freeze my membership?",
@@ -587,10 +587,10 @@
                  }
              ],
     "seo":  {
-                "title":  "IRONPEAK Gym | Premium Fitness Center | Forge Your Legacy",
-                "description":  "IRONPEAK is Noida\u0027s most premium fitness center. World-class equipment, expert trainers, and transformative programs. Join 5000+ members today.",
-                "keywords":  "premium gym, fitness center, personal training, CrossFit, yoga, weight training, Noida gym, Delhi NCR gym",
+                "title":  "Muscle House Fitness Club | Premium Gym in Pune | Build Your Legacy",
+                "description":  "Muscle House Fitness Club is Pune\u0027s most premium fitness center. World-class equipment, expert trainers, and transformative programs. Join 5000+ members today.",
+                "keywords":  "premium gym, fitness center, personal training, CrossFit, yoga, weight training, Pune gym, Maharashtra gym, Muscle House",
                 "ogImage":  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200\u0026q=80",
-                "siteUrl":  "https://ironpeak.in"
+                "siteUrl":  "https://musclehouse.in"
             }
 }

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useScroll, motion, useSpring } from "framer-motion";
 
 export function ScrollProgress() {
@@ -14,8 +14,8 @@ export function ScrollProgress() {
       className="fixed top-0 left-0 right-0 h-[2px] z-[100] origin-left"
       style={{
         scaleX,
-        background: "linear-gradient(90deg, #E50914, #ff4444, #E50914)",
-        boxShadow: "0 0 10px rgba(229,9,20,0.8), 0 0 20px rgba(229,9,20,0.4)",
+        background: "linear-gradient(90deg, #F5A623, #f0a020, #F5A623)",
+        boxShadow: "0 0 10px rgba(245,166,35,0.8), 0 0 20px rgba(245,166,35,0.4)",
       }}
     />
   );

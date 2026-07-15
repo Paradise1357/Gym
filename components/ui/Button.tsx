@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { ReactNode } from "react";
@@ -28,10 +28,10 @@ export function Button({
 
   const variants = {
     primary:
-      "bg-[#E50914] text-white hover:bg-[#ff1a1a] shadow-lg shadow-[#E50914]/20 hover:shadow-[#E50914]/40",
+      "bg-[#F5A623] text-white hover:bg-[#f0a020] shadow-lg shadow-[#F5A623]/20 hover:shadow-[#F5A623]/40",
     outline:
-      "border border-white/20 text-white hover:border-[#E50914] hover:text-[#E50914] bg-transparent",
-    ghost: "text-white hover:text-[#E50914] bg-transparent",
+      "border border-white/20 text-white hover:border-[#F5A623] hover:text-[#F5A623] bg-transparent",
+    ghost: "text-white hover:text-[#F5A623] bg-transparent",
   };
 
   const sizes = {

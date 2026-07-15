@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Calculator, RefreshCw } from "lucide-react";
@@ -40,7 +40,7 @@ export function BMICalculator() {
 
   return (
     <section id="bmi" className="section-padding bg-[#0a0a0a] relative overflow-hidden">
-      <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#E50914]/5 rounded-full blur-[80px] pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#F5A623]/5 rounded-full blur-[80px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -63,7 +63,7 @@ export function BMICalculator() {
                       onClick={() => { setUnit(u); handleReset(); }}
                       className={`px-4 py-2 rounded-md text-sm font-medium transition-all capitalize ${
                         unit === u
-                          ? "bg-[#E50914] text-white shadow-lg"
+                          ? "bg-[#F5A623] text-white shadow-lg"
                           : "text-gray-400 hover:text-white"
                       }`}
                     >
@@ -84,7 +84,7 @@ export function BMICalculator() {
                       value={weight}
                       onChange={(e) => setWeight(e.target.value)}
                       placeholder={unit === "metric" ? "e.g. 70" : "e.g. 154"}
-                      className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all"
+                      className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all"
                     />
                   </div>
 
@@ -99,7 +99,7 @@ export function BMICalculator() {
                         value={height}
                         onChange={(e) => setHeight(e.target.value)}
                         placeholder="e.g. 175"
-                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all"
+                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all"
                       />
                     </div>
                   ) : (
@@ -113,14 +113,14 @@ export function BMICalculator() {
                           value={heightFt}
                           onChange={(e) => setHeightFt(e.target.value)}
                           placeholder="ft"
-                          className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all"
+                          className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all"
                         />
                         <input
                           type="number"
                           value={heightIn}
                           onChange={(e) => setHeightIn(e.target.value)}
                           placeholder="in"
-                          className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all"
+                          className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all"
                         />
                       </div>
                     </div>
@@ -133,7 +133,7 @@ export function BMICalculator() {
                     onClick={handleCalculate}
                     whileHover={{ scale: 1.03 }}
                     whileTap={{ scale: 0.97 }}
-                    className="flex-1 flex items-center justify-center gap-2 bg-[#E50914] text-white py-3.5 rounded-lg font-semibold text-sm tracking-wide hover:bg-[#ff1a1a] transition-colors shadow-lg shadow-[#E50914]/20"
+                    className="flex-1 flex items-center justify-center gap-2 bg-[#F5A623] text-white py-3.5 rounded-lg font-semibold text-sm tracking-wide hover:bg-[#f0a020] transition-colors shadow-lg shadow-[#F5A623]/20"
                   >
                     <Calculator className="w-4 h-4" />
                     Calculate BMI
@@ -183,7 +183,7 @@ export function BMICalculator() {
                             className="absolute inset-y-0 left-0 rounded-full transition-all duration-1000"
                             style={{
                               width: `${getBMIPercent(result.bmi)}%`,
-                              background: `linear-gradient(90deg, #3b82f6, #22c55e, #f59e0b, #E50914)`,
+                              background: `linear-gradient(90deg, #3b82f6, #22c55e, #f59e0b, #F5A623)`,
                             }}
                           />
                           <motion.div
@@ -212,7 +212,7 @@ export function BMICalculator() {
                         }}
                         whileHover={{ scale: 1.03 }}
                         whileTap={{ scale: 0.97 }}
-                        className="inline-flex items-center justify-center gap-2 border border-[#E50914]/40 text-[#E50914] py-3 rounded-lg font-semibold text-sm hover:bg-[#E50914]/10 transition-all mt-auto"
+                        className="inline-flex items-center justify-center gap-2 border border-[#F5A623]/40 text-[#F5A623] py-3 rounded-lg font-semibold text-sm hover:bg-[#F5A623]/10 transition-all mt-auto"
                       >
                         Get a Personalized Plan
                       </motion.a>
@@ -225,8 +225,8 @@ export function BMICalculator() {
                       exit={{ opacity: 0 }}
                       className="flex flex-col items-center justify-center h-full text-center py-8"
                     >
-                      <div className="w-16 h-16 rounded-full bg-[#E50914]/10 flex items-center justify-center mb-4">
-                        <Calculator className="w-8 h-8 text-[#E50914]/50" />
+                      <div className="w-16 h-16 rounded-full bg-[#F5A623]/10 flex items-center justify-center mb-4">
+                        <Calculator className="w-8 h-8 text-[#F5A623]/50" />
                       </div>
                       <p className="text-gray-500 text-sm">
                         Enter your details and calculate your BMI to see personalized insights.
@@ -238,7 +238,7 @@ export function BMICalculator() {
                           { label: "Underweight", range: "< 18.5", color: "#3b82f6" },
                           { label: "Normal Weight", range: "18.5 – 24.9", color: "#22c55e" },
                           { label: "Overweight", range: "25 – 29.9", color: "#f59e0b" },
-                          { label: "Obese", range: "≥ 30", color: "#E50914" },
+                          { label: "Obese", range: "≥ 30", color: "#F5A623" },
                         ].map((item) => (
                           <div key={item.label} className="flex items-center justify-between text-xs">
                             <div className="flex items-center gap-2">

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
@@ -14,14 +14,14 @@ export function FAQSection() {
 
   return (
     <section id="faq" className="section-padding bg-[#0a0a0a] relative overflow-hidden">
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-[#E50914]/4 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-[#F5A623]/4 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
           badge="FAQ"
           title="FREQUENTLY ASKED"
           titleAccent="QUESTIONS"
-          subtitle="Everything you need to know about IRONPEAK"
+          subtitle="Everything you need to know about MUSCLE HOUSE"
         />
 
         <div className="mt-14 max-w-3xl mx-auto space-y-3">
@@ -30,7 +30,7 @@ export function FAQSection() {
               <div
                 className={`glass rounded-xl border transition-all duration-300 overflow-hidden ${
                   openIndex === i
-                    ? "border-[#E50914]/40 bg-[#E50914]/5"
+                    ? "border-[#F5A623]/40 bg-[#F5A623]/5"
                     : "border-white/10 hover:border-white/20"
                 }`}
               >
@@ -49,7 +49,7 @@ export function FAQSection() {
                   <motion.div
                     animate={{ rotate: openIndex === i ? 0 : 0 }}
                     className={`flex-shrink-0 ml-4 w-6 h-6 rounded-full flex items-center justify-center transition-colors ${
-                      openIndex === i ? "bg-[#E50914] text-white" : "bg-white/10 text-gray-400"
+                      openIndex === i ? "bg-[#F5A623] text-white" : "bg-white/10 text-gray-400"
                     }`}
                   >
                     {openIndex === i ? (
@@ -99,7 +99,7 @@ export function FAQSection() {
             }}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="inline-flex items-center gap-2 border border-[#E50914]/40 text-[#E50914] px-6 py-3 rounded-sm font-semibold text-sm hover:bg-[#E50914]/10 transition-all"
+            className="inline-flex items-center gap-2 border border-[#F5A623]/40 text-[#F5A623] px-6 py-3 rounded-sm font-semibold text-sm hover:bg-[#F5A623]/10 transition-all"
           >
             Contact Us
           </motion.a>

@@ -1,4 +1,4 @@
-import type { Config } from "tailwindcss";
+﻿import type { Config } from "tailwindcss";
 
 const config: Config = {
   darkMode: "class",
@@ -14,9 +14,9 @@ const config: Config = {
         background: "#0a0a0a",
         foreground: "#ffffff",
         accent: {
-          DEFAULT: "#E50914",
-          hover: "#ff1a1a",
-          dark: "#b30710",
+          DEFAULT: "#F5A623",
+          hover: "#f0a020",
+          dark: "#c47d10",
         },
         muted: {
           DEFAULT: "#1a1a1a",
@@ -33,8 +33,7 @@ const config: Config = {
           "linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 60%, rgba(10,10,10,1) 100%)",
         "card-gradient":
           "linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%)",
-        "red-gradient":
-          "linear-gradient(135deg, #E50914 0%, #b30710 100%)",
+        "gold-gradient": "linear-gradient(135deg, #F5A623 0%, #c47d10 100%)",
       },
       animation: {
         float: "float 6s ease-in-out infinite",

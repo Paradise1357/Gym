@@ -13,10 +13,10 @@ function StatCounter({ value, label, suffix }: { value: string; label: string; s
   return (
     <div ref={ref} className="text-center group">
       <div
-        className="text-3xl md:text-4xl font-bold text-white group-hover:text-[#E50914] transition-colors duration-300"
+        className="text-3xl md:text-4xl font-bold text-white group-hover:text-[#F5A623] transition-colors duration-300"
         style={{ fontFamily: "'Bebas Neue', sans-serif" }}
       >
-        <span className="text-[#E50914]">{count}</span>
+        <span className="text-[#F5A623]">{count}</span>
         <span className="text-white/80">{suffix}</span>
       </div>
       <div className="text-[10px] text-gray-500 mt-1 tracking-[0.25em] uppercase font-medium">{label}</div>
@@ -53,7 +53,7 @@ export function HeroSection() {
         <div
           className="absolute inset-0"
           style={{
-            background: "radial-gradient(ellipse 70% 60% at 20% 50%, rgba(229,9,20,0.08) 0%, transparent 70%)",
+            background: "radial-gradient(ellipse 70% 60% at 20% 50%, rgba(245,166,35,0.08) 0%, transparent 70%)",
           }}
         />
       </div>
@@ -63,13 +63,13 @@ export function HeroSection() {
         <motion.div
           animate={{ opacity: [0.1, 0.2, 0.1] }}
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute -top-32 -right-32 w-[400px] h-[400px] bg-[#E50914] rounded-full blur-[120px]"
+          className="absolute -top-32 -right-32 w-[400px] h-[400px] bg-[#F5A623] rounded-full blur-[120px]"
           style={{ willChange: "opacity" }}
         />
         <motion.div
           animate={{ opacity: [0.05, 0.12, 0.05] }}
           transition={{ duration: 13, repeat: Infinity, ease: "easeInOut", delay: 4 }}
-          className="absolute -bottom-32 -left-32 w-[400px] h-[400px] bg-[#E50914] rounded-full blur-[120px]"
+          className="absolute -bottom-32 -left-32 w-[400px] h-[400px] bg-[#F5A623] rounded-full blur-[120px]"
           style={{ willChange: "opacity" }}
         />
       </div>
@@ -96,18 +96,18 @@ export function HeroSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-flex items-center gap-3 mb-8"
           >
-            <div className="flex items-center gap-2 px-4 py-2 rounded-full border border-[#E50914]/30 bg-[#E50914]/8 backdrop-blur-md">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-full border border-[#F5A623]/30 bg-[#F5A623]/8 backdrop-blur-md">
               <motion.span
                 animate={{ scale: [1, 1.4, 1], opacity: [1, 0.6, 1] }}
                 transition={{ duration: 2.5, repeat: Infinity }}
-                className="w-1.5 h-1.5 bg-[#E50914] rounded-full"
+                className="w-1.5 h-1.5 bg-[#F5A623] rounded-full"
                 style={{ willChange: "transform, opacity" }}
               />
-              <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#E50914]">
+              <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#F5A623]">
                 {gym.tagline}
               </span>
             </div>
-            <div className="h-px w-16 bg-gradient-to-r from-[#E50914]/60 to-transparent" />
+            <div className="h-px w-16 bg-gradient-to-r from-[#F5A623]/60 to-transparent" />
             <span className="text-xs text-gray-500 tracking-widest">EST. {gymData.gym.founded}</span>
           </motion.div>
 
@@ -125,9 +125,9 @@ export function HeroSection() {
             <span
               className="block text-[clamp(4rem,12vw,11rem)] tracking-tight leading-none"
               style={{
-                WebkitTextStroke: "2px #E50914",
+                WebkitTextStroke: "2px #F5A623",
                 color: "transparent",
-                textShadow: "0 0 60px rgba(229,9,20,0.4)",
+                textShadow: "0 0 60px rgba(245,166,35,0.4)",
               }}
             >
               {hero.headingAccent}
@@ -150,7 +150,7 @@ export function HeroSection() {
                 <motion.a
                   href="#pricing"
                   onClick={(e) => { e.preventDefault(); document.querySelector("#pricing")?.scrollIntoView({ behavior: "smooth" }); }}
-                  className="group relative inline-flex items-center gap-3 bg-[#E50914] text-white px-8 py-4 font-bold tracking-wider text-sm overflow-hidden rounded-sm"
+                  className="group relative inline-flex items-center gap-3 bg-[#F5A623] text-white px-8 py-4 font-bold tracking-wider text-sm overflow-hidden rounded-sm"
                   whileHover={{ scale: 1.04 }}
                   whileTap={{ scale: 0.96 }}
                 >
@@ -171,7 +171,7 @@ export function HeroSection() {
                   whileHover={{ scale: 1.04 }}
                   whileTap={{ scale: 0.96 }}
                 >
-                  <div className="w-7 h-7 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#E50914] group-hover:bg-[#E50914]/10 transition-all">
+                  <div className="w-7 h-7 rounded-full border border-white/30 flex items-center justify-center group-hover:border-[#F5A623] group-hover:bg-[#F5A623]/10 transition-all">
                     <Play className="w-3 h-3 fill-white ml-0.5" />
                   </div>
                   FREE TRIAL
@@ -216,7 +216,7 @@ export function HeroSection() {
           <motion.div
             animate={{ y: [0, 14, 0], opacity: [1, 0, 1] }}
             transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-            className="w-1 h-1.5 bg-[#E50914] rounded-full mt-1.5"
+            className="w-1 h-1.5 bg-[#F5A623] rounded-full mt-1.5"
             style={{ willChange: "transform, opacity" }}
           />
         </div>

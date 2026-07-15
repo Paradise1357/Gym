@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Link, Share2, AtSign } from "lucide-react";
@@ -54,7 +54,7 @@ export function TrainersSection() {
                         href={href}
                         whileHover={{ scale: 1.2 }}
                         whileTap={{ scale: 0.9 }}
-                        className="w-10 h-10 bg-[#E50914] rounded-full flex items-center justify-center text-white hover:bg-[#ff1a1a] transition-colors"
+                        className="w-10 h-10 bg-[#F5A623] rounded-full flex items-center justify-center text-white hover:bg-[#f0a020] transition-colors"
                         onClick={(e) => e.stopPropagation()}
                       >
                         <Icon className="w-4 h-4" />
@@ -66,14 +66,14 @@ export function TrainersSection() {
                 {/* Info */}
                 <div className="p-5">
                   <h3 className="text-lg font-bold text-white">{trainer.name}</h3>
-                  <p className="text-[#E50914] text-sm font-medium mt-0.5">{trainer.specialty}</p>
+                  <p className="text-[#F5A623] text-sm font-medium mt-0.5">{trainer.specialty}</p>
                   <p className="text-gray-400 text-xs mt-2 line-clamp-2">{trainer.bio}</p>
 
                   <div className="flex items-center justify-between mt-4 pt-4 border-t border-white/10">
                     <span className="text-xs text-gray-500">{trainer.experience} exp.</span>
                     <div className="flex gap-1">
                       {trainer.certifications.map((cert) => (
-                        <span key={cert} className="text-xs px-2 py-0.5 bg-[#E50914]/10 text-[#E50914] rounded-sm font-medium">
+                        <span key={cert} className="text-xs px-2 py-0.5 bg-[#F5A623]/10 text-[#F5A623] rounded-sm font-medium">
                           {cert}
                         </span>
                       ))}
@@ -82,7 +82,7 @@ export function TrainersSection() {
                 </div>
 
                 {/* Hover border */}
-                <div className="absolute inset-0 rounded-2xl border-2 border-[#E50914] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 rounded-2xl border-2 border-[#F5A623] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </motion.div>
             </StaggerItem>
           ))}

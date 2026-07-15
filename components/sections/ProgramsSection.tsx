@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Clock, BarChart2, ArrowRight } from "lucide-react";
@@ -11,7 +11,7 @@ export function ProgramsSection() {
 
   return (
     <section id="programs" className="section-padding bg-[#0d0d0d] relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-radial from-[#E50914]/5 via-transparent to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-radial from-[#F5A623]/5 via-transparent to-transparent pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -40,7 +40,7 @@ export function ProgramsSection() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#111] via-transparent to-transparent" />
                   {/* Category badge */}
-                  <div className="absolute top-3 left-3 px-2.5 py-1 bg-[#E50914] text-white text-xs font-semibold rounded-sm tracking-wide">
+                  <div className="absolute top-3 left-3 px-2.5 py-1 bg-[#F5A623] text-white text-xs font-semibold rounded-sm tracking-wide">
                     {program.category}
                   </div>
                 </div>
@@ -65,7 +65,7 @@ export function ProgramsSection() {
                   {/* CTA */}
                   <motion.button
                     whileHover={{ x: 4 }}
-                    className="flex items-center gap-2 text-[#E50914] text-sm font-semibold group/btn"
+                    className="flex items-center gap-2 text-[#F5A623] text-sm font-semibold group/btn"
                   >
                     Learn More
                     <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
@@ -73,7 +73,7 @@ export function ProgramsSection() {
                 </div>
 
                 {/* Hover border */}
-                <div className="absolute inset-0 rounded-2xl border-2 border-[#E50914] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                <div className="absolute inset-0 rounded-2xl border-2 border-[#F5A623] opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
               </motion.div>
             </StaggerItem>
           ))}

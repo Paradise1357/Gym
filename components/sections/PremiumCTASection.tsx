@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import { ArrowRight, Zap } from "lucide-react";
 import gymData from "@/data/gym.json";
@@ -10,7 +10,7 @@ export function PremiumCTASection() {
     <section className="relative py-24 overflow-hidden bg-[#0a0a0a]">
       {/* Background glow */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-        <div className="w-[600px] h-[300px] bg-[#E50914]/10 rounded-full blur-[120px]" />
+        <div className="w-[600px] h-[300px] bg-[#F5A623]/10 rounded-full blur-[120px]" />
       </div>
 
       {/* Grid overlay */}
@@ -29,10 +29,10 @@ export function PremiumCTASection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#E50914]/30 bg-[#E50914]/8 backdrop-blur-md mb-6"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#F5A623]/30 bg-[#F5A623]/8 backdrop-blur-md mb-6"
         >
-          <Zap className="w-3.5 h-3.5 text-[#E50914] fill-[#E50914]" />
-          <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#E50914]">
+          <Zap className="w-3.5 h-3.5 text-[#F5A623] fill-[#F5A623]" />
+          <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#F5A623]">
             Limited Time Offer
           </span>
         </motion.div>
@@ -49,9 +49,9 @@ export function PremiumCTASection() {
           <span className="text-white">START YOUR </span>
           <span
             style={{
-              WebkitTextStroke: "2px #E50914",
+              WebkitTextStroke: "2px #F5A623",
               color: "transparent",
-              textShadow: "0 0 40px rgba(229,9,20,0.3)",
+              textShadow: "0 0 40px rgba(245,166,35,0.3)",
             }}
           >
             JOURNEY TODAY
@@ -85,7 +85,7 @@ export function PremiumCTASection() {
             }}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="group inline-flex items-center gap-3 bg-[#E50914] text-white px-10 py-4 font-bold tracking-wider text-sm rounded-sm shadow-xl shadow-[#E50914]/30 hover:bg-[#ff1a1a] transition-colors"
+            className="group inline-flex items-center gap-3 bg-[#F5A623] text-white px-10 py-4 font-bold tracking-wider text-sm rounded-sm shadow-xl shadow-[#F5A623]/30 hover:bg-[#f0a020] transition-colors"
           >
             CLAIM FREE MONTH
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

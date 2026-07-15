@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import {
@@ -19,7 +19,7 @@ export function AboutSection() {
   return (
     <section id="about" className="section-padding bg-[#0a0a0a] relative overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#E50914]/3 to-transparent pointer-events-none" />
+      <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#F5A623]/3 to-transparent pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
@@ -29,7 +29,7 @@ export function AboutSection() {
               <div className="relative h-[500px] rounded-2xl overflow-hidden">
                 <Image
                   src={about.image}
-                  alt="About IRONPEAK"
+                  alt="About MUSCLE HOUSE"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -42,13 +42,13 @@ export function AboutSection() {
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                 className="absolute -bottom-6 -right-6 glass rounded-2xl p-6 border border-white/10"
               >
-                <div className="text-4xl font-bold text-[#E50914]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
+                <div className="text-4xl font-bold text-[#F5A623]" style={{ fontFamily: "'Bebas Neue', sans-serif" }}>
                   {gymData.gym.founded}
                 </div>
                 <div className="text-xs text-gray-400 tracking-widest uppercase mt-1">Est. Year</div>
               </motion.div>
               {/* Red accent line */}
-              <div className="absolute -left-4 top-8 bottom-8 w-1 bg-gradient-to-b from-transparent via-[#E50914] to-transparent rounded-full" />
+              <div className="absolute -left-4 top-8 bottom-8 w-1 bg-gradient-to-b from-transparent via-[#F5A623] to-transparent rounded-full" />
             </div>
           </MotionWrapper>
 
@@ -65,7 +65,7 @@ export function AboutSection() {
               <p className="text-gray-400 leading-relaxed mt-6 mb-6">
                 {about.description}
               </p>
-              <div className="glass rounded-xl p-5 border border-[#E50914]/20 bg-[#E50914]/5">
+              <div className="glass rounded-xl p-5 border border-[#F5A623]/20 bg-[#F5A623]/5">
                 <p className="text-sm text-gray-300 leading-relaxed italic">
                   &ldquo;{about.mission}&rdquo;
                 </p>
@@ -77,7 +77,7 @@ export function AboutSection() {
         {/* Features Grid */}
         <SectionHeader
           badge="Why Choose Us"
-          title="THE IRONPEAK"
+          title="THE MUSCLE HOUSE"
           titleAccent="DIFFERENCE"
           subtitle="Everything you need to achieve extraordinary results"
         />
@@ -88,11 +88,11 @@ export function AboutSection() {
             return (
               <StaggerItem key={feature.title}>
                 <motion.div
-                  whileHover={{ y: -5, borderColor: "rgba(229,9,20,0.4)" }}
+                  whileHover={{ y: -5, borderColor: "rgba(245,166,35,0.4)" }}
                   className="glass rounded-xl p-6 border border-white/10 group cursor-default h-full"
                 >
-                  <div className="w-12 h-12 bg-[#E50914]/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-[#E50914]/20 transition-colors">
-                    <Icon className="w-6 h-6 text-[#E50914]" />
+                  <div className="w-12 h-12 bg-[#F5A623]/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-[#F5A623]/20 transition-colors">
+                    <Icon className="w-6 h-6 text-[#F5A623]" />
                   </div>
                   <h3 className="text-lg font-bold text-white mb-2">{feature.title}</h3>
                   <p className="text-gray-400 text-sm leading-relaxed">{feature.description}</p>

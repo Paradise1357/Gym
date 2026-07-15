@@ -1,11 +1,11 @@
-@tailwind base;
+﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
   --font-inter: 'Inter', sans-serif;
   --font-bebas: 'Bebas Neue', sans-serif;
-  --accent: #E50914;
+  --accent: #F5A623;
   --background: #0a0a0a;
 }
 
@@ -25,13 +25,13 @@ body {
   font-family: var(--font-inter);
   overflow-x: hidden;
   background-image:
-    radial-gradient(circle at top left, rgba(229, 9, 20, 0.12), transparent 34%),
+    radial-gradient(circle at top left, rgba(245, 166, 35, 0.12), transparent 34%),
     radial-gradient(circle at bottom right, rgba(255, 255, 255, 0.04), transparent 24%);
   background-attachment: fixed;
 }
 
 ::selection {
-  background: rgba(229, 9, 20, 0.35);
+  background: rgba(245, 166, 35, 0.35);
   color: white;
 }
 
@@ -43,7 +43,7 @@ body {
   background: #0a0a0a;
 }
 ::-webkit-scrollbar-thumb {
-  background: #E50914;
+  background: #F5A623;
   border-radius: 3px;
 }
 
@@ -65,16 +65,16 @@ body {
 
 /* Red glow effect */
 .red-glow {
-  box-shadow: 0 0 30px rgba(229, 9, 20, 0.3);
+  box-shadow: 0 0 30px rgba(245, 166, 35, 0.3);
 }
 
 .red-glow-text {
-  text-shadow: 0 0 30px rgba(229, 9, 20, 0.5);
+  text-shadow: 0 0 30px rgba(245, 166, 35, 0.5);
 }
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #E50914, #ff4444);
+  background: linear-gradient(135deg, #F5A623, #f0a020);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -105,7 +105,7 @@ body {
 .gradient-border {
   position: relative;
   background: linear-gradient(#0a0a0a, #0a0a0a) padding-box,
-    linear-gradient(135deg, #E50914, transparent, #E50914) border-box;
+    linear-gradient(135deg, #F5A623, transparent, #F5A623) border-box;
   border: 1px solid transparent;
 }
 

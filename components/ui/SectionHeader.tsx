@@ -1,4 +1,4 @@
-import { MotionWrapper } from "./MotionWrapper";
+﻿import { MotionWrapper } from "./MotionWrapper";
 import { cn } from "@/lib/utils";
 
 interface SectionHeaderProps {
@@ -22,7 +22,7 @@ export function SectionHeader({
     <div className={cn(centered && "text-center", className)}>
       {badge && (
         <MotionWrapper delay={0}>
-          <span className="inline-block px-4 py-1.5 text-xs font-semibold tracking-[0.2em] uppercase text-[#E50914] border border-[#E50914]/30 rounded-full mb-4 bg-[#E50914]/5">
+          <span className="inline-block px-4 py-1.5 text-xs font-semibold tracking-[0.2em] uppercase text-[#F5A623] border border-[#F5A623]/30 rounded-full mb-4 bg-[#F5A623]/5">
             {badge}
           </span>
         </MotionWrapper>
@@ -34,7 +34,7 @@ export function SectionHeader({
         >
           {title}{" "}
           {titleAccent && (
-            <span className="text-[#E50914]">{titleAccent}</span>
+            <span className="text-[#F5A623]">{titleAccent}</span>
           )}
         </h2>
       </MotionWrapper>

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Clock } from "lucide-react";
@@ -24,7 +24,7 @@ export function ScheduleSection() {
 
   return (
     <section id="schedule" className="section-padding bg-[#0d0d0d] relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-radial from-[#E50914]/4 via-transparent to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-radial from-[#F5A623]/4 via-transparent to-transparent pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -97,7 +97,7 @@ export function ScheduleSection() {
                 onClick={() => setActiveDay(i)}
                 className={`flex-shrink-0 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                   activeDay === i
-                    ? "bg-[#E50914] text-white"
+                    ? "bg-[#F5A623] text-white"
                     : "bg-white/5 text-gray-400 hover:text-white"
                 }`}
               >

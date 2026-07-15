@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { motion } from "framer-motion";
 import { Dumbbell, Zap, Award, Shield, Star, Trophy } from "lucide-react";
 
@@ -35,9 +35,9 @@ function MarqueeRow({ reverse = false, speed = 25 }: { reverse?: boolean; speed?
           return (
             <div
               key={i}
-              className="flex items-center gap-3 px-8 py-4 mx-2 rounded-xl border border-white/5 bg-white/[0.02] hover:border-[#E50914]/20 hover:bg-[#E50914]/5 transition-all duration-300 group flex-shrink-0"
+              className="flex items-center gap-3 px-8 py-4 mx-2 rounded-xl border border-white/5 bg-white/[0.02] hover:border-[#F5A623]/20 hover:bg-[#F5A623]/5 transition-all duration-300 group flex-shrink-0"
             >
-              <Icon className="w-4 h-4 text-[#E50914]/60 group-hover:text-[#E50914] transition-colors" />
+              <Icon className="w-4 h-4 text-[#F5A623]/60 group-hover:text-[#F5A623] transition-colors" />
               <span className="text-sm font-semibold text-gray-500 group-hover:text-gray-300 tracking-wider uppercase transition-colors whitespace-nowrap">
                 {partner.name}
               </span>

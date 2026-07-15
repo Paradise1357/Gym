@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Phone, Mail, MapPin, Clock, Send, MessageCircle, CheckCircle2 } from "lucide-react";
@@ -63,7 +63,7 @@ export function ContactSection() {
   return (
     <section id="contact" className="section-padding bg-[#0d0d0d] relative overflow-hidden">
       {/* Background glow */}
-      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#E50914]/5 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#F5A623]/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
@@ -82,10 +82,10 @@ export function ContactSection() {
                 <a
                   key={label}
                   href={href}
-                  className="flex items-start gap-4 glass rounded-xl p-4 border border-white/10 group hover:border-[#E50914]/30 transition-all"
+                  className="flex items-start gap-4 glass rounded-xl p-4 border border-white/10 group hover:border-[#F5A623]/30 transition-all"
                 >
-                  <div className="w-10 h-10 rounded-lg bg-[#E50914]/10 flex items-center justify-center flex-shrink-0 group-hover:bg-[#E50914]/20 transition-colors">
-                    <Icon className="w-5 h-5 text-[#E50914]" />
+                  <div className="w-10 h-10 rounded-lg bg-[#F5A623]/10 flex items-center justify-center flex-shrink-0 group-hover:bg-[#F5A623]/20 transition-colors">
+                    <Icon className="w-5 h-5 text-[#F5A623]" />
                   </div>
                   <div>
                     <div className="text-xs text-gray-500 uppercase tracking-wider font-semibold mb-0.5">
@@ -122,7 +122,7 @@ export function ContactSection() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="IRONPEAK Location"
+                title="MUSCLE HOUSE Location"
               />
             </div>
           </MotionWrapper>
@@ -145,7 +145,7 @@ export function ContactSection() {
                   </p>
                   <button
                     onClick={() => { setSubmitted(false); setFormState({ name: "", email: "", phone: "", subject: "", message: "" }); }}
-                    className="mt-6 text-sm text-[#E50914] hover:underline"
+                    className="mt-6 text-sm text-[#F5A623] hover:underline"
                   >
                     Send another message
                   </button>
@@ -167,7 +167,7 @@ export function ContactSection() {
                         value={formState.name}
                         onChange={handleChange}
                         placeholder="John Doe"
-                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all text-sm"
+                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all text-sm"
                       />
                     </div>
                     <div>
@@ -182,7 +182,7 @@ export function ContactSection() {
                         value={formState.email}
                         onChange={handleChange}
                         placeholder="john@example.com"
-                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all text-sm"
+                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all text-sm"
                       />
                     </div>
                   </div>
@@ -199,7 +199,7 @@ export function ContactSection() {
                         value={formState.phone}
                         onChange={handleChange}
                         placeholder="+1 (555) 000-0000"
-                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all text-sm"
+                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all text-sm"
                       />
                     </div>
                     <div>
@@ -212,7 +212,7 @@ export function ContactSection() {
                         required
                         value={formState.subject}
                         onChange={handleChange}
-                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all text-sm appearance-none"
+                        className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all text-sm appearance-none"
                       >
                         <option value="" className="bg-[#111]">Select subject</option>
                         <option value="membership" className="bg-[#111]">Membership Inquiry</option>
@@ -236,7 +236,7 @@ export function ContactSection() {
                       value={formState.message}
                       onChange={handleChange}
                       placeholder="Tell us about your fitness goals..."
-                      className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#E50914]/50 focus:ring-1 focus:ring-[#E50914]/30 transition-all text-sm resize-none"
+                      className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-[#F5A623]/50 focus:ring-1 focus:ring-[#F5A623]/30 transition-all text-sm resize-none"
                     />
                   </div>
 
@@ -245,7 +245,7 @@ export function ContactSection() {
                     disabled={loading}
                     whileHover={{ scale: loading ? 1 : 1.02 }}
                     whileTap={{ scale: loading ? 1 : 0.98 }}
-                    className="w-full flex items-center justify-center gap-3 bg-[#E50914] text-white py-4 rounded-lg font-semibold text-sm tracking-wide hover:bg-[#ff1a1a] transition-colors shadow-lg shadow-[#E50914]/20 disabled:opacity-70 disabled:cursor-not-allowed"
+                    className="w-full flex items-center justify-center gap-3 bg-[#F5A623] text-white py-4 rounded-lg font-semibold text-sm tracking-wide hover:bg-[#f0a020] transition-colors shadow-lg shadow-[#F5A623]/20 disabled:opacity-70 disabled:cursor-not-allowed"
                   >
                     {loading ? (
                       <>
